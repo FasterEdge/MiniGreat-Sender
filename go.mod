@@ -1,6 +1,6 @@
 module github.com/FasterEdge/MiniGreat-Sender
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/eclipse/paho.mqtt.golang v1.5.2
@@ -13,6 +13,6 @@ require (
 
 require (
 	github.com/goburrow/serial v0.1.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 )
